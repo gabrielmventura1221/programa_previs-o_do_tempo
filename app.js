@@ -38,6 +38,7 @@ async function verTemperatura (cidade) {
     console.log("Os dados da Temperatura são:", dadosTemperatura);
 
     exibirMensagem(`A temperatura atual de ${cidade} é de ${dadosTemperatura.current.temperature_2m}°.`);
+    limparCampo();
 }
 
 
